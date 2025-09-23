@@ -98,14 +98,23 @@ class MathOperationsPractice {
         double kecepatan = 65.5;
         double waktu = 2.75;
         double jarak = kecepatan*waktu;
+
         // - Hitung bunga majemuk menggunakan rumus sederhana: jumlah = pokok * (1 + suku_bunga) ^ waktu
         // Gunakan Math.pow() untuk perpangkatan
         // pokok = 1000, suku_bunga = 0.05 (5%), waktu = 3 tahun
+        double pokok=1000;
+        double sukuBunga= 0.05;
+        int tahun = 3;
+        double bunga=pokok*Math.pow((1+sukuBunga),tahun);
 
         // - Hitung rata-rata dari lima nilai ujian: 85, 92, 78, 96, 88
+        int u1=85, u2=92, u3=78,u4=78,u5=88;
+        double rataRata=(u1+u2+u3+u4+u5)/5.0;
 
         // - Print semua hasil dengan format yang proper (pertimbangkan menggunakan String.format())
         System.out.println("Hasil Jarak: " + jarak);
+        System.out.println("Bunga Setelah 3 Tahun: " +bunga);
+        System.out.println("Rata-rata: "+ rataRata);
     }
 }
 
